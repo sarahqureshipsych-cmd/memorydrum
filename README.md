@@ -88,6 +88,14 @@ This project was developed under the guidance of **Dr. Malik Roshan Ara**, Assis
 >
 > "Your interest in the history and seeing your project brought back pleasant memories and made me smile."
 
+**Dr. David Pantalony**, Curator, Science and Medicine, Ingenium – Canada's Museums of Science and Innovation:
+
+> "This is remarkable. Thank you for sharing this excellent recreation of the memory drum."
+> "This simulation is a very helpful window into the practical history of the memory drum and memory studies in general. It would be great to pair this with a historical memory drum on display as an interactive. Congratulations!!"
+
+**Phil Loring**, Curator of the History of Medicine, Norwegian Museum of Science and Technology / National Museum of Medicine, Oslo:
+> "Your elegant simulator, and your historical explanation linking the memory drum to a kymograph turned on its side, add a wholly new dimension to my understanding."
+
 ### Classroom Adoption
 
 **Dr. Cathy Faye**, Margaret Clark Morgan Executive Director of the Cummings Center for the History of Psychology at The University of Akron, on using the Simulator in her teaching:
@@ -103,6 +111,8 @@ This project was developed under the guidance of **Dr. Malik Roshan Ara**, Assis
 **Professor Stephan Lewandowsky**, Chair in Cognitive Psychology, University of Bristol:
 > "That's a really nice 'memory drum'. I actually remember seeing one in my supervisor's lab when I was an undergraduate – but even then it was already considered a museum piece."
 
+**Dr. Alexandra Rutherford**, Professor, Department of Psychology, York University, Director of Psychology's Feminist Voices:
+> "Your dedication to Mary Whiton Calkins is very touching. I am glad this history lives on!!"
 
 ---
 
